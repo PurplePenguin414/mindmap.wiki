@@ -1,4 +1,3 @@
-# Updating
 
 ```
 cd /opt/mindmap   # your folder
