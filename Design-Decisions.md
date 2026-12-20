@@ -1,19 +1,25 @@
-# Freeform layout, no auto-arrange
+From the code comments, README and build notes.
 
-An auto-layout rearranges your map when you add a node. Freeform keeps your spatial memory intact.
+## Freeform layout, no auto-arrange
+The README says nothing auto-arranges, ever. You place nodes where you want them.
 
-# Descriptions hidden until revealed
+## Deleting a node reattaches its children
+Children move up to the deleted node's parent, so nothing is lost or orphaned. The center node cannot be deleted while it has branches.
 
-Keeps a large map readable.
+## Cross-links are separate from the tree
+A connection can join any two nodes and has its own style and color.
 
-# Print through a dedicated document
+## Undo restores the whole map state
+The browser keeps the last 50 states and sends the chosen one back to the server in one call.
 
-It is the only approach that exported huge maps reliably.
+## Descriptions hidden until asked for
+Double-click a node, or use Show all descriptions.
 
-# Single password
+## A dedicated print document
+See [[PDF Export|PDF-Export]].
 
-A personal tool; no accounts.
+## One password
+There are no accounts.
 
-# Two repositories in the author's setup
-
-One generic repository for others and a separate personal one with server-specific settings. The generic one is what you should clone.
+## Two repositories
+A generic repo for others, and a personal copy with the author's server settings and icons.
