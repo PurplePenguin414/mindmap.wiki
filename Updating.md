@@ -1,8 +1,7 @@
-
 ```
-cd /opt/mindmap   # your folder
+cd /path/to/mindmap
 git pull
 docker compose build && docker compose up -d
 ```
 
-`.env` and `db/` are not tracked by git, so a pull never touches your password hash or your saved maps. If you changed JS or CSS, bump the `?v=N` cache-busting number on those files so browsers fetch the new versions.
+`.env`, `db/*.db` and its WAL files are in `.gitignore`, so a pull does not touch your password hash or your saved maps. If you change a `.js` or `.css` file, bump the `?v=N` number on its references so browsers fetch the new version.
