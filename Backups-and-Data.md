@@ -1,3 +1,3 @@
-# Backups and Data
+Maps, nodes and connections are in a SQLite database in the `db` folder, which is mounted from `./db` on the host. Back up that folder and `.env`. For a copy while the app is running, use SQLite's online backup into a dated file rather than copying the live file. (The database uses write-ahead logging, so the `.db-wal` and `.db-shm` files sit beside it.)
 
-Maps are stored in SQLite. With Docker the database lives in `./db` on the host. Back up that folder and `.env`. For a live copy use SQLite's online backup into a dated file rather than copying the file while the app is running.
+Tables: `maps`, `nodes` (with parent, level and x/y position) and `links` (the connections between any two nodes, with style and color). Deleting a map removes its nodes and links.
